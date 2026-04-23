@@ -1,0 +1,8 @@
+kafka-python
+Faker
+pyspark==3.5.1
+streamlit
+pandas
+altair
+sqlalchemy
+setuptools
